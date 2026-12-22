@@ -1,0 +1,7 @@
+Reference-model validation (Python; not an HDL simulator run)
+Supplied practice rows checked: 16
+Pass: 16
+Fail: 0
+Derived Boolean function: output_y = NOT reset AND enable AND input_a AND input_b
+All 16 supplied rows match this function.
+Four-state X/Z checks are specified in tb_digital_controller.v; run with an HDL simulator for simulator evidence.

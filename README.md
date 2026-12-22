@@ -32,4 +32,4 @@ vvp controller_sim
 Expected console output includes PASS for normal, missing, invalid, and reset-priority cases, followed by `ALL TESTS PASSED`.
 
 ## Limitations
-This is a small combinational practice controller only. It has no clock, state machine, timing constraints, physical design, or hardware 
+This is a small combinational practice controller only. It has no clock, state machine, timing constraints, physical design, or hardware validation. X/Z are simulation values and are not physical logic levels. No real client or personal data is used.
